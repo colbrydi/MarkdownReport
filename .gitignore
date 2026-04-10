@@ -1,0 +1,31 @@
+# --------------------------------------------------
+# Report / output directories
+# --------------------------------------------------
+
+# Default report output folder
+report/
+
+# Any generic output folders you might use
+outputs/
+output/
+build/
+dist/
+envs/
+
+# --------------------------------------------------
+# Jupyter / Python noise
+# --------------------------------------------------
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# --------------------------------------------------
+# OS / editor noise
+# --------------------------------------------------
+
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
