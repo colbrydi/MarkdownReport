@@ -1,0 +1,9 @@
+channels:
+  - conda-forge
+dependencies:
+  - markdown
+  - jupyter
+  - matplotlib
+  - pandas
+  - tabulate
+  - xhtml2pdf
